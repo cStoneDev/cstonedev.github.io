@@ -1,609 +1,284 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Carlos M. Piedra | Computer Engineering Student</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./style.css" />
-  </head>
-  <body>
-    <!-- Animated Background -->
-    <div class="bg-animation">
-      <div class="gradient-orb orb-1"></div>
-      <div class="gradient-orb orb-2"></div>
-      <div class="gradient-orb orb-3"></div>
-      <div class="grid-overlay"></div>
-    </div>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos M. Piedra, Technical Leader and informatics engineer</title>
+<meta name="description" content="Carlos M. Piedra is Technical Leader at byONTOP MX. He leads web development, cloud infrastructure and AI automation, with a solid backend architecture background.">
+<link rel="canonical" href="https://cstonedev.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://cstonedev.github.io/">
+<meta property="og:title" content="Carlos M. Piedra, Technical Leader">
+<meta property="og:description" content="Web development, cloud infrastructure and AI automation, on solid backend architecture. Also, you can throw a stone.">
+<meta property="og:site_name" content="cStone">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://cstonedev.github.io/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The name Carlos M. Piedra under the surface of a teal lake, with a stone skipping across it">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Carlos M. Piedra, Technical Leader">
+<meta name="twitter:description" content="Web development, cloud infrastructure and AI automation, on solid backend architecture. Also, you can throw a stone.">
+<meta name="twitter:image" content="https://cstonedev.github.io/img/share.jpg">
+<meta name="twitter:image:alt" content="The name Carlos M. Piedra under the surface of a teal lake, with a stone skipping across it">
+<meta name="theme-color" content="#33565e">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<script>
+/* A picture lost on the way is asked for once more, and never shows a broken icon. */
+addEventListener('error',function(e){var i=e.target,p=i.parentNode;if(i.tagName!=='IMG')return;i.style.visibility='hidden';if(i.again)return;i.again=1;i.addEventListener('load',function(){i.style.visibility=''});
+setTimeout(function(){var f=function(u){return u.replace(/\.(avif|webp)/g,'.$1?2')};p.querySelectorAll('source').forEach(function(s){s.srcset=f(s.srcset)});i.src=f(i.getAttribute('src'))},150)},true);
+</script>
+<link rel="preload" href="fonts/commissioner-stone.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/commissioner-text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Carlos M. Piedra",
+  "alternateName": ["Carlos Miguel Piedra Alvarez", "cStone"],
+  "jobTitle": "Technical Leader",
+  "worksFor": { "@type": "Organization", "name": "byONTOP MX", "address": { "@type": "PostalAddress", "addressCountry": "MX" } },
+  "address": { "@type": "PostalAddress", "addressLocality": "Artemisa", "addressCountry": "CU" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Technological University of Havana José Antonio Echeverría (CUJAE)", "url": "https://cujae.cu/" },
+  "knowsLanguage": ["es", "en"],
+  "knowsAbout": ["Backend architecture", "Web development", "Cloud infrastructure", "AI automation"],
+  "email": "mailto:carlosmiguelpiedraalvarez@gmail.com",
+  "url": "https://cstonedev.github.io/",
+  "sameAs": ["https://github.com/cStoneDev", "https://www.linkedin.com/in/carlos-miguel-piedra-alvarez-7427302b5", "https://www.instagram.com/_carlos_piedra_"]
+}
+</script>
+<link rel="modulepreload" href="js/water.js"><link rel="modulepreload" href="js/shaders.js"><link rel="modulepreload" href="js/gl.js">
+<script type="module" src="js/main.js"></script>
+<noscript><style>#throw{visibility:hidden}#throw .spot{visibility:visible}#throw-last{display:none}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
 
-    <!-- Custom Cursor -->
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
+<header class="top">
+  <a class="mark" href="#home">cStone</a>
+  <nav aria-label="Main">
+    <ul class="links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="menu-btn" type="button" popovertarget="menu">
+      <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></svg>
+      Menu
+    </button>
+    <ul class="menu" id="menu" popover>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-      <div class="nav-brand">
-        <span class="brand-pulse"></span>
-        <span>Carlos Piedra</span>
+<main>
+  <section class="hero" id="home" aria-labelledby="name">
+    <picture class="poster"><source media="(max-aspect-ratio:799/1000)" type="image/avif" srcset="img/lake-tall.avif"><source media="(max-aspect-ratio:799/1000)" srcset="img/lake-tall.webp"><source type="image/avif" srcset="img/lake-wide.avif"><img src="img/lake-wide.webp" alt="" width="2160" height="900" fetchpriority="high" decoding="sync"></picture>
+    <h1 id="name"><span class="first">Carlos M.</span> <span class="last">Piedra</span></h1>
+    <div class="foot">
+      <div class="said">
+        <p class="role">Technical Leader at byONTOP MX. Web, cloud and AI automation, built on solid backend architecture.</p>
+        <a class="go" href="#experience">See my work</a>
       </div>
-      <ul class="nav-links">
-        <li><a href="#about"><span>01.</span> About</a></li>
-        <li><a href="#experience"><span>02.</span> Experience</a></li>
-        <li><a href="#education"><span>03.</span> Education</a></li>
-        <li><a href="#projects"><span>04.</span> Projects</a></li>
-        <li><a href="#contact"><span>05.</span> Contact</a></li>
+      <div class="toss">
+        <button id="throw" type="button"><span class="spot"><picture class="pebble"><source media="(max-aspect-ratio:799/1000)" type="image/avif" srcset="img/pebble-tall.avif"><source media="(max-aspect-ratio:799/1000)" srcset="img/pebble-tall.webp"><source type="image/avif" srcset="img/pebble-wide.avif"><img src="img/pebble-wide.webp" alt="" width="440" height="380" fetchpriority="high" decoding="sync"></picture></span><span class="label">Throw a stone</span></button>
+        <p class="result" id="result" role="status">Piedra is Spanish for stone.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="deep">
+  <div class="deep-water" aria-hidden="true"></div>
+  <section class="about" id="about" aria-labelledby="about-h">
+    <picture class="portrait">
+      <source type="image/avif" srcset="img/portrait-480.avif 480w, img/portrait-800.avif 800w, img/portrait-1200.avif 1200w" sizes="(max-width: 47.99rem) 100vw, 56vw">
+      <img src="img/portrait-800.webp" width="800" height="736" alt="Portrait of Carlos M. Piedra in a dark blazer, looking at the camera" loading="lazy" decoding="async">
+    </picture>
+    <div class="about-text">
+      <h2 id="about-h">I build the part below the surface.</h2>
+      <p>I'm an informatics engineer and I lead a technical team across web development, cloud infrastructure and AI automation. My background is backend architecture, the foundation everything else stands on.</p>
+      <p>I live in Artemisa, Cuba, work remotely, and speak Spanish and English.</p>
+    </div>
+  </section>
+
+  <section class="experience" id="experience" aria-labelledby="exp-h">
+    <div class="exp-head">
+      <h2 id="exp-h">Experience</h2>
+      <div class="lane" data-hits=".5" data-after="#exp-h" aria-hidden="true"></div>
+    </div>
+    <ol class="roles">
+
+      <li class="role-row lead">
+        <div class="who">
+          <h3>Technical Leader</h3>
+          <p class="org">byONTOP MX</p>
+          <p class="when">April 2026 - Present<br>Mexico, remote</p>
+        </div>
+        <div class="what">
+          <p class="gist">I lead the technical team: web development, cloud infrastructure and AI automation for clients in the United States, Mexico, Costa Rica, Peru and the rest of Latin America.</p>
+          <ul class="works">
+            <li class="big">
+              <h4>LandoDealer</h4>
+              <p>An automotive inventory platform, built from scratch and integrated with the Marketcheck API. Dealership listings are fully automated and always in sync.</p>
+            </li>
+            <li>
+              <h4>Bitrix24 CRM automation</h4>
+              <p>Lead capture, deal pipelines and internal workflows through its REST API. Less manual work, faster commercial response.</p>
+            </li>
+            <li>
+              <h4>GEO/SEO and AI assistants</h4>
+              <p>GEO/SEO audits and custom AI chatbots. Higher visibility in AI-powered search, automated customer support.</p>
+            </li>
+            <li>
+              <h4>Cloud across the client portfolio</h4>
+              <p>Cloudflare (DNS, WAF, Workers and Pages) and Google Cloud administration.</p>
+            </li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="role-row second">
+        <div class="lane" data-hits=".20 .74" data-small=".24 .86" aria-hidden="true"></div>
+        <div class="who">
+          <h3>Webmaster</h3>
+          <p class="org">byONTOP MX</p>
+          <p class="when">June 2025 - April 2026<br>Mexico, remote</p>
+        </div>
+        <div class="what">
+          <p class="gist">Full-stack web solutions for international clients: custom e-commerce on WordPress and WooCommerce, and personalized chatbots. Deployed and maintained on Cloudflare and Google Cloud.</p>
+        </div>
+      </li>
+
+      <li class="role-row third">
+        <div class="lane" data-hits=".12 .50 .82" data-small=".16 .62" aria-hidden="true"></div>
+        <div class="who">
+          <h3>Software Engineer, Thesis Intern</h3>
+          <p class="org"><a href="https://aica.cu/">Laboratorios AICA+</a></p>
+          <p class="when">February 2025 - April 2026<br>Havana</p>
+        </div>
+        <div class="what">
+          <ul class="works two">
+            <li>
+              <h4>Digital Signature Coordinator</h4>
+              <p>A microservices system I architected and delivered on my own. It was the final deliverable to the company, and my bachelor thesis.</p>
+              <p class="stack">NestJS, Next.js, MongoDB, MinIO</p>
+            </li>
+            <li>
+              <h4>Personnel Management migration</h4>
+              <p>Led a 3-person team moving legacy back ends from Laravel, for better scalability and performance.</p>
+              <p class="stack">NestJS, PostgreSQL</p>
+            </li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="role-row fourth">
+        <div class="lane" data-hits=".09 .34 .52 .63 .70" data-small=".12 .42 .62 .74" data-sinks aria-hidden="true"></div>
+        <div class="who">
+          <h3>Frontend Developer</h3>
+          <p class="org"><a href="https://magestic.onrender.com/">Magestic</a></p>
+          <p class="when">2024 - 2025</p>
+        </div>
+        <div class="what">
+          <p class="gist">Landing page for Magestic Professional Cleaning Services in Kendall, FL. HTML and CSS.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="education" id="education" aria-labelledby="edu-h">
+    <div class="sink" aria-hidden="true"></div>
+    <div class="edu-top">
+    <div class="degree">
+      <h2 id="edu-h">Bachelor in Informatics Engineering</h2>
+      <p>Technological University of Havana “José Antonio Echeverría”, <a href="https://cujae.cu/">CUJAE</a>. Graduated July 2026.</p>
+    </div>
+    <dl class="grades">
+      <div class="g1"><dt>Final grade</dt><dd><b>4.89</b> <span>/ 5.00</span></dd></div>
+      <div class="g2"><dt>Thesis, Digital Signature Coordinator System</dt><dd><b>5.00</b> <span>/ 5.00</span></dd></div>
+    </dl>
+    </div>
+    <div class="skills">
+      <h3>Skills</h3>
+      <dl>
+        <div><dt>Back end</dt><dd><ul><li>Java (Spring Boot)</li><li>Node (NestJS)</li><li>Python</li><li>PHP</li><li>REST API integrations</li></ul></dd></div>
+        <div><dt>Front end</dt><dd><ul><li>React (Next.js)</li><li>Vue</li><li>TypeScript</li><li>JavaScript</li><li>WordPress</li><li>WooCommerce</li></ul></dd></div>
+        <div><dt>Data</dt><dd><ul><li>PostgreSQL</li><li>MongoDB</li></ul></dd></div>
+        <div><dt>Cloud</dt><dd><ul><li>Cloudflare</li><li>Google Cloud</li><li>Docker</li></ul></dd></div>
+        <div><dt>AI and search</dt><dd><ul><li>LLM chatbots and automation</li><li>Model Context Protocol (MCP)</li><li>GEO/SEO</li></ul></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="projects" id="projects" aria-labelledby="pro-h">
+    <div class="pro-head">
+      <h2 id="pro-h">Projects</h2>
+      <p>Public code, open to read. First, a zoo management app in two halves: the interface floats, the API holds it up.</p>
+    </div>
+    <div class="zoo">
+      <article class="half ui">
+        <h3><a href="https://github.com/cStoneDev/zoo_frontend">Zoo Web UI<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg></a></h3>
+        <div>
+          <p>The front end, with reactive state management and data visualization.</p>
+          <p class="stack">JavaScript, Vue, Vuetify, Pinia, Axios</p>
+          <p class="when">2024 - 2025</p>
+        </div>
+      </article>
+      <svg class="waterline" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true"><path class="wl-fill" d="M0 60H1000V-1H0Z"/><path class="wl-line" d="M0 60H1000"/></svg>
+      <article class="half api">
+        <h3><a href="https://github.com/cStoneDev/zoo_backend">Zoo Web API<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg></a></h3>
+        <div>
+          <p>The back end of the same app, with JWT security and Swagger documentation.</p>
+          <p class="stack">Java, Spring Boot, JasperReports, JWT, Swagger</p>
+          <p class="when">2024 - 2025</p>
+        </div>
+      </article>
+    </div>
+    <article class="tweets">
+      <h3><a href="https://github.com/cStoneDev/python-course">Tweet Sentiment Analysis<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg></a></h3>
+      <p>Interactive sentiment analysis of tweets with Streamlit and NLTK.</p>
+      <p class="stack">Python, Streamlit, NLTK</p>
+      <p class="when">2024</p>
+    </article>
+  </section>
+
+  </div>
+
+  <section class="contact" id="contact" aria-labelledby="con-h">
+    <picture class="poster"><source media="(max-aspect-ratio:799/1000)" type="image/avif" srcset="img/bed-tall.avif"><source media="(max-aspect-ratio:799/1000)" srcset="img/bed-tall.webp"><source type="image/avif" srcset="img/bed-wide.avif"><img src="img/bed-wide.webp" alt="" width="2160" height="900" loading="lazy" decoding="async"></picture>
+    <div class="con-text">
+      <h2 id="con-h">Every stone ends up here. Messages too.</h2>
+      <p class="mail"><a id="email" href="mailto:carlosmiguelpiedraalvarez@gmail.com">carlosmiguelpiedra<wbr>alvarez@gmail.com</a>
+        <button id="copy" type="button" data-email="carlosmiguelpiedraalvarez@gmail.com" hidden>
+          <svg class="i-copy" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,32H88a8,8,0,0,0-8,8V80H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H168a8,8,0,0,0,8-8V176h40a8,8,0,0,0,8-8V40A8,8,0,0,0,216,32ZM160,208H48V96H160Zm48-48H176V88a8,8,0,0,0-8-8H96V48H208Z"/></svg>
+          <svg class="i-done" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>
+          <span>Copy address</span>
+        </button>
+      </p>
+      <p class="sr" id="copy-said" role="status"></p>
+      <ul class="social">
+        <li><a href="https://github.com/cStoneDev"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208.31,75.68A59.78,59.78,0,0,0,202.93,28,8,8,0,0,0,196,24a59.75,59.75,0,0,0-48,24H124A59.75,59.75,0,0,0,76,24a8,8,0,0,0-6.93,4,59.78,59.78,0,0,0-5.38,47.68A58.14,58.14,0,0,0,56,104v8a56.06,56.06,0,0,0,48.44,55.47A39.8,39.8,0,0,0,96,192v8H72a24,24,0,0,1-24-24A40,40,0,0,0,8,136a8,8,0,0,0,0,16,24,24,0,0,1,24,24,40,40,0,0,0,40,40H96v16a8,8,0,0,0,16,0V192a24,24,0,0,1,48,0v40a8,8,0,0,0,16,0V192a39.8,39.8,0,0,0-8.44-24.53A56.06,56.06,0,0,0,216,112v-8A58.14,58.14,0,0,0,208.31,75.68ZM200,112a40,40,0,0,1-40,40H112a40,40,0,0,1-40-40v-8a41.74,41.74,0,0,1,6.9-22.48A8,8,0,0,0,80,73.83a43.81,43.81,0,0,1,.79-33.58,43.88,43.88,0,0,1,32.32,20.06A8,8,0,0,0,119.82,64h32.35a8,8,0,0,0,6.74-3.69,43.87,43.87,0,0,1,32.32-20.06A43.81,43.81,0,0,1,192,73.83a8.09,8.09,0,0,0,1,7.65A41.72,41.72,0,0,1,200,104Z"/></svg>GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/carlos-miguel-piedra-alvarez-7427302b5"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"/></svg>LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/_carlos_piedra_"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></svg>Instagram</a></li>
       </ul>
-      <button class="nav-toggle" aria-label="Toggle navigation">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-    </nav>
-
-    <main>
-      <!-- Hero Section -->
-      <section class="hero" id="home">
-        <div class="hero-content">
-          <div class="hero-text">
-            <p class="greeting">Hi, my name is</p>
-            <h1 class="glitch-text" data-text="Carlos M. Piedra">Carlos M. Piedra</h1>
-            <h2 class="tagline">
-              <span class="typing-text"></span><span class="cursor-blink">|</span>
-            </h2>
-            <p class="hero-description">
-              I'm a Computer Engineering Student passionate about building 
-              <span class="highlight">efficient full-stack solutions</span> and 
-              <span class="highlight">robust backend architectures</span> with engineering precision.
-            </p>
-            <div class="hero-buttons">
-              <a href="#projects" class="btn btn-primary">
-                <span>View My Work</span>
-                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M5 12h14M12 5l7 7-7 7"/>
-                </svg>
-              </a>
-              <a href="#contact" class="btn btn-secondary">Contact Me</a>
-            </div>
-            <div class="hero-stats">
-              <div class="stat-item">
-                <span class="stat-number" data-target="2">0</span>
-                <span class="stat-label">Years Experience</span>
-              </div>
-              <div class="stat-item">
-                <span class="stat-number" data-target="10">0</span>
-                <span class="stat-label">Projects Completed</span>
-              </div>
-              <div class="stat-item">
-                <span class="stat-number" data-target="5">0</span>
-                <span class="stat-label">Technologies</span>
-              </div>
-            </div>
-          </div>
-          <div class="hero-image">
-            <div class="image-container">
-              <div class="image-ring ring-1"></div>
-              <div class="image-ring ring-2"></div>
-              <div class="image-ring ring-3"></div>
-              <div class="image-wrapper">
-                <img
-                  src="./images/photo_2024-01-20_20-31-51.webp"
-                  alt="Carlos Piedra"
-                  class="profile-photo"
-                />
-                <div class="image-overlay"></div>
-              </div>
-              <div class="floating-badge badge-1">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
-                </svg>
-                <span>Backend</span>
-              </div>
-              <div class="floating-badge badge-2">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <rect x="3" y="3" width="18" height="18" rx="2"/>
-                  <circle cx="8.5" cy="8.5" r="1.5"/>
-                  <polyline points="21 15 16 10 5 21"/>
-                </svg>
-                <span>Frontend</span>
-              </div>
-              <div class="floating-badge badge-3">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <ellipse cx="12" cy="5" rx="9" ry="3"/>
-                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
-                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
-                </svg>
-                <span>Database</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="scroll-indicator">
-          <span>Scroll Down</span>
-          <div class="scroll-line"></div>
-        </div>
-      </section>
-
-      <!-- About Section -->
-      <section class="section about-section" id="about">
-        <div class="container">
-          <h2 class="section-title">
-            <span class="title-number">01.</span>
-            <span class="title-text">About Me</span>
-            <span class="title-line"></span>
-          </h2>
-          <div class="about-grid">
-            <div class="about-content">
-              <p class="about-text">
-                Hello! I'm Carlos, a passionate programmer focused on solving complex problems 
-                efficiently. Currently based in Havana, I specialize in 
-                <span class="text-highlight">full-stack development</span> and 
-                <span class="text-highlight">backend architecture</span>.
-              </p>
-              <p class="about-text">
-                My approach blends the rigorous logic of computer engineering with modern 
-                aesthetic sensibilities. I don't just write code; I architect digital 
-                experiences that are as performant as they are visually engaging.
-              </p>
-              <p class="about-text">
-                Here are some of my projects. Feel free to contact me ^_^
-              </p>
-            </div>
-            <div class="about-cards">
-              <div class="glass-card stat-card">
-                <div class="card-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="12" cy="12" r="10"/>
-                    <polyline points="12 6 12 12 16 14"/>
-                  </svg>
-                </div>
-                <div class="card-content">
-                  <span class="card-number">2+</span>
-                  <span class="card-label">Years Experience</span>
-                </div>
-              </div>
-              <div class="glass-card stat-card">
-                <div class="card-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
-                  </svg>
-                </div>
-                <div class="card-content">
-                  <span class="card-number">10+</span>
-                  <span class="card-label">Projects Delivered</span>
-                </div>
-              </div>
-              <div class="glass-card stat-card">
-                <div class="card-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
-                    <path d="M6 12v5c3 3 9 3 12 0v-5"/>
-                  </svg>
-                </div>
-                <div class="card-content">
-                  <span class="card-number">CUJAE</span>
-                  <span class="card-label">Current Education</span>
-                </div>
-              </div>
-              <div class="glass-card stat-card">
-                <div class="card-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                    <circle cx="12" cy="10" r="3"/>
-                  </svg>
-                </div>
-                <div class="card-content">
-                  <span class="card-number">Havana</span>
-                  <span class="card-label">Primary Location</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Experience Section -->
-      <section class="section experience-section" id="experience">
-        <div class="container">
-          <h2 class="section-title">
-            <span class="title-number">02.</span>
-            <span class="title-text">Experience</span>
-            <span class="title-line"></span>
-          </h2>
-          <div class="timeline">
-            <div class="timeline-item">
-              <div class="timeline-marker">
-                <div class="marker-dot"></div>
-                <div class="marker-ring"></div>
-              </div>
-              <div class="timeline-content glass-card">
-                <div class="timeline-header">
-                  <div class="header-left">
-                    <h3>
-                      <a href="https://aica.cu/" target="_blank" rel="noopener noreferrer">
-                        AICA+ Pharmaceutical Laboratories
-                        <svg class="external-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                          <polyline points="15 3 21 3 21 9"/>
-                          <line x1="10" y1="14" x2="21" y2="3"/>
-                        </svg>
-                      </a>
-                    </h3>
-                    <span class="role">Backend Developer</span>
-                  </div>
-                  <span class="timeline-date">2025 — Present</span>
-                </div>
-                <p>Developed a migration of the back-end of AICA's Personnel Management system to Nest.js and PostgreSQL.</p>
-                <p>Implementing a Digital Signatures Coordinator system using Nest.JS and Next.JS that integrates in the Documentation and Quality systems utilizing MongoDB and MinIO.</p>
-                <div class="tech-stack">
-                  <span class="tech-badge">Nest.JS</span>
-                  <span class="tech-badge">Next.JS</span>
-                  <span class="tech-badge">MongoDB</span>
-                  <span class="tech-badge">MinIO</span>
-                  <span class="tech-badge">PostgreSQL</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="timeline-item">
-              <div class="timeline-marker">
-                <div class="marker-dot"></div>
-                <div class="marker-ring"></div>
-              </div>
-              <div class="timeline-content glass-card">
-                <div class="timeline-header">
-                  <div class="header-left">
-                    <h3>
-                      <a href="https://magestic.onrender.com/" target="_blank" rel="noopener noreferrer">
-                        Magestic
-                        <svg class="external-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                          <polyline points="15 3 21 3 21 9"/>
-                          <line x1="10" y1="14" x2="21" y2="3"/>
-                        </svg>
-                      </a>
-                    </h3>
-                    <span class="role">Frontend Developer</span>
-                  </div>
-                  <span class="timeline-date">2024 — 2025</span>
-                </div>
-                <p>Successfully launched a landing page for Magestic Professional Cleaning Services in Kendall, FL</p>
-                <div class="tech-stack">
-                  <span class="tech-badge">HTML</span>
-                  <span class="tech-badge">CSS</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Education Section -->
-      <section class="section education-section" id="education">
-        <div class="container">
-          <h2 class="section-title">
-            <span class="title-number">03.</span>
-            <span class="title-text">Education</span>
-            <span class="title-line"></span>
-          </h2>
-          <div class="education-grid">
-            <div class="education-card glass-card">
-              <div class="edu-header">
-                <div class="edu-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
-                    <path d="M6 12v5c3 3 9 3 12 0v-5"/>
-                  </svg>
-                </div>
-                <div>
-                  <h3>
-                    <a href="https://cujae.cu/" target="_blank" rel="noopener noreferrer">
-                      Technological University of Habana "José Antonio Echeverría"
-                      <svg class="external-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                        <polyline points="15 3 21 3 21 9"/>
-                        <line x1="10" y1="14" x2="21" y2="3"/>
-                      </svg>
-                    </a>
-                  </h3>
-                  <span class="edu-date">2023 — Present</span>
-                  <span class="edu-status">3rd Year Student</span>
-                </div>
-              </div>
-              <p class="edu-description">
-                Currently pursuing a degree in Computer Engineering. My education focuses on 
-                building solid algorithmic foundations and deep technical expertise.
-              </p>
-              <div class="skills-container">
-                <div class="skill-item">
-                  <span class="skill-name">C / Java / Python</span>
-                  <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
-                </div>
-                <div class="skill-item">
-                  <span class="skill-name">JavaScript / TypeScript</span>
-                  <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
-                </div>
-                <div class="skill-item">
-                  <span class="skill-name">Spring Boot / Nest.JS</span>
-                  <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
-                </div>
-                <div class="skill-item">
-                  <span class="skill-name">Vue / Next.JS</span>
-                  <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
-                </div>
-                <div class="skill-item">
-                  <span class="skill-name">MongoDB / PostgreSQL</span>
-                  <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
-                </div>
-              </div>
-            </div>
-            <div class="education-visual">
-              <div class="visual-card glass-card">
-                <div class="visual-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-                    <path d="M2 17l10 5 10-5"/>
-                    <path d="M2 12l10 5 10-5"/>
-                  </svg>
-                </div>
-                <h4>Academic Excellence</h4>
-                <p>Building strong foundations in computer science and software engineering</p>
-                <div class="visual-line"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Projects Section -->
-      <section class="section projects-section" id="projects">
-        <div class="container">
-          <h2 class="section-title">
-            <span class="title-number">04.</span>
-            <span class="title-text">Projects</span>
-            <span class="title-line"></span>
-          </h2>
-          <div class="projects-grid">
-            <div class="project-card glass-card">
-              <div class="project-header">
-                <div class="project-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <rect x="3" y="3" width="18" height="18" rx="2"/>
-                    <circle cx="8.5" cy="8.5" r="1.5"/>
-                    <polyline points="21 15 16 10 5 21"/>
-                  </svg>
-                </div>
-                <div class="project-links">
-                  <a href="https://github.com/cStoneDev/zoo_frontend" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-                    </svg>
-                  </a>
-                  <a href="https://github.com/cStoneDev/zoo_frontend" target="_blank" rel="noopener noreferrer" aria-label="External">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                      <polyline points="15 3 21 3 21 9"/>
-                      <line x1="10" y1="14" x2="21" y2="3"/>
-                    </svg>
-                  </a>
-                </div>
-              </div>
-              <h3>Zoo Web UI</h3>
-              <p>Front-end for a zoo management web application with reactive state management and sophisticated data visualization.</p>
-              <div class="tech-stack">
-                <span class="tech-badge">JS</span>
-                <span class="tech-badge">Vue</span>
-                <span class="tech-badge">Vuetify</span>
-                <span class="tech-badge">Pinia</span>
-                <span class="tech-badge">Axios</span>
-              </div>
-              <span class="project-date">2024 — 2025</span>
-            </div>
-
-            <div class="project-card glass-card">
-              <div class="project-header">
-                <div class="project-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <rect x="3" y="3" width="18" height="18" rx="2"/>
-                    <circle cx="8.5" cy="8.5" r="1.5"/>
-                    <polyline points="21 15 16 10 5 21"/>
-                  </svg>
-                </div>
-                <div class="project-links">
-                  <a href="https://github.com/cStoneDev/zoo_backend" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-                    </svg>
-                  </a>
-                  <a href="https://github.com/cStoneDev/zoo_backend" target="_blank" rel="noopener noreferrer" aria-label="External">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                      <polyline points="15 3 21 3 21 9"/>
-                      <line x1="10" y1="14" x2="21" y2="3"/>
-                    </svg>
-                  </a>
-                </div>
-              </div>
-              <h3>Zoo Web API</h3>
-              <p>Back-end for a zoo management web application implementing JWT security and Swagger documentation.</p>
-              <div class="tech-stack">
-                <span class="tech-badge">Java</span>
-                <span class="tech-badge">Spring Boot</span>
-                <span class="tech-badge">JasperReport</span>
-                <span class="tech-badge">JWT</span>
-                <span class="tech-badge">Swagger</span>
-              </div>
-              <span class="project-date">2024 — 2025</span>
-            </div>
-
-            <div class="project-card glass-card">
-              <div class="project-header">
-                <div class="project-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
-                    <line x1="12" y1="22.08" x2="12" y2="12"/>
-                  </svg>
-                </div>
-                <div class="project-links">
-                  <a href="https://github.com/cStoneDev/python-course" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-                    </svg>
-                  </a>
-                  <a href="https://github.com/cStoneDev/python-course" target="_blank" rel="noopener noreferrer" aria-label="External">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                      <polyline points="15 3 21 3 21 9"/>
-                      <line x1="10" y1="14" x2="21" y2="3"/>
-                    </svg>
-                  </a>
-                </div>
-              </div>
-              <h3>Tweet Sentiment Analysis</h3>
-              <p>An interactive sentiment analysis of tweets using streamlit for data visualization and nltk for sentiment analysis.</p>
-              <div class="tech-stack">
-                <span class="tech-badge">Python</span>
-                <span class="tech-badge">Streamlit</span>
-                <span class="tech-badge">Nltk</span>
-              </div>
-              <span class="project-date">2024</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Contact Section -->
-      <section class="section contact-section" id="contact">
-        <div class="container">
-          <h2 class="section-title">
-            <span class="title-number">05.</span>
-            <span class="title-text">Get In Touch</span>
-            <span class="title-line"></span>
-          </h2>
-          <p class="contact-intro">
-            I'm currently looking for new opportunities. Whether you have a question 
-            or just want to say hi, I'll try my best to get back to you!
-          </p>
-          <div class="contact-grid">
-            <a href="https://github.com/cStoneDev" target="_blank" rel="noopener noreferrer" class="contact-card glass-card">
-              <div class="contact-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-                </svg>
-              </div>
-              <div class="contact-info">
-                <span class="contact-label">GitHub</span>
-                <span class="contact-value">@cStoneDev</span>
-              </div>
-              <div class="contact-arrow">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M5 12h14M12 5l7 7-7 7"/>
-                </svg>
-              </div>
-            </a>
-
-            <a href="https://www.linkedin.com/in/carlos-piedra-7427302b5" target="_blank" rel="noopener noreferrer" class="contact-card glass-card">
-              <div class="contact-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-                  <rect x="2" y="9" width="4" height="12"/>
-                  <circle cx="4" cy="4" r="2"/>
-                </svg>
-              </div>
-              <div class="contact-info">
-                <span class="contact-label">LinkedIn</span>
-                <span class="contact-value">Carlos Piedra</span>
-              </div>
-              <div class="contact-arrow">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M5 12h14M12 5l7 7-7 7"/>
-                </svg>
-              </div>
-            </a>
-
-            <a href="https://www.instagram.com/_carlos_piedra_" target="_blank" rel="noopener noreferrer" class="contact-card glass-card">
-              <div class="contact-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <rect x="2" y="2" width="20" height="20" rx="5"/>
-                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-                </svg>
-              </div>
-              <div class="contact-info">
-                <span class="contact-label">Instagram</span>
-                <span class="contact-value">@_carlos_piedra_</span>
-              </div>
-              <div class="contact-arrow">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M5 12h14M12 5l7 7-7 7"/>
-                </svg>
-              </div>
-            </a>
-          </div>
-          <div class="contact-cta">
-            <div class="email-container glass-card">
-              <span class="email-text">carlosmiguelpiedraalvarez@gmail.com</span>
-              <button class="copy-btn" onclick="copyEmail(this)">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <rect x="9" y="9" width="13" height="13" rx="2"/>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
-                </svg>
-                <span>Copy</span>
-              </button>
-            </div>
-            <a href="mailto:carlosmiguelpiedraalvarez@gmail.com" class="btn btn-primary btn-large">
-              <span>Say Hello</span>
-              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
-              </svg>
-            </a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="footer-content">
-        <p>Designed & Built by Carlos M. Piedra</p>
-        <p class="footer-year">© 2026</p>
-        <div class="footer-social">
-          <a href="https://github.com/cStoneDev" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-            </svg>
-          </a>
-          <a href="https://www.linkedin.com/in/carlos-piedra-7427302b5" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-              <rect x="2" y="9" width="4" height="12"/>
-              <circle cx="4" cy="4" r="2"/>
-            </svg>
-          </a>
-          <a href="https://www.instagram.com/_carlos_piedra_" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="2" y="2" width="20" height="20" rx="5"/>
-              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-            </svg>
-          </a>
-        </div>
-      </div>
-    </footer>
-
-    <!-- Loading Screen -->
-    <div class="loader">
-      <div class="loader-content">
-        <div class="loader-logo">CP</div>
-        <div class="loader-bar">
-          <div class="loader-fill"></div>
-        </div>
-        <span class="loader-text">Loading...</span>
+    </div>
+    <div class="shore">
+      <div class="boulder" aria-hidden="true"><picture class="rock"><source media="(max-aspect-ratio:799/1000)" type="image/avif" srcset="img/boulder-tall.avif"><source media="(max-aspect-ratio:799/1000)" srcset="img/boulder-tall.webp"><source type="image/avif" srcset="img/boulder-wide.avif"><img src="img/boulder-wide.webp" alt="" width="680" height="536" loading="lazy" decoding="async"></picture></div>
+      <div class="closing">
+        <button id="throw-last" type="button">Throw one last stone</button>
+        <p id="bed-line" role="status">The big one is me.</p>
       </div>
     </div>
-
-    <script src="./script.js"></script>
-  </body>
+  </section>
+</main>
+</body>
 </html>
